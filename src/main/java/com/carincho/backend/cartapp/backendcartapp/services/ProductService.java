@@ -1,0 +1,11 @@
+package com.carincho.backend.cartapp.backendcartapp.services;
+
+import java.util.List;
+
+import com.carincho.backend.cartapp.backendcartapp.models.entities.Product;
+
+public interface ProductService {
+
+    List<Product> findAll();
+
+}
